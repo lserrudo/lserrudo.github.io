@@ -15,6 +15,7 @@ category: teaching
 - [Lecture8](/assets/pdf/Lectures/C8_Micro.pdf)
 - [Lecture9](/assets/pdf/Lectures/C9_Micro.pdf)
 - [Lecture12](/assets/pdf/Lectures/C12_Micro.pdf)
+- [Lecture20](/assets/pdf/Lectures/C20_Micro.pdf)
 
 ## Problem Sets
 #### Consumer Theory
