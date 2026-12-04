@@ -33,11 +33,13 @@ category: teaching
 - [First Term](/assets/pdf/Exams2-2026/ExamI.pdf)
 - [First Term 2nd chance](/assets/pdf/Exams2-2026/ExamI_rec.pdf)
 - [Second Term](/assets/pdf/Exams2-2026/ExamII.pdf)
+- [Third Term](/assets/pdf/Exams2-2026/ExamIII.pdf)
 
 ## Solutions
 - [First Term Solutions](/assets/pdf/Exams2-2026/ExamI_Sol.pdf)
 - [First Term 2nd chance Solutions](/assets/pdf/Exams2-2026/ExamI_rec_Sol.pdf)
 - [Second Term Solutions](/assets/pdf/Exams2-2026/ExamII_Sol.pdf)
+- [Third Term Solutions](/assets/pdf/Exams2-2026/ExamIII_Sol.pdf)
   
 ## Student evaluation status
 - [Student Status](/assets/pdf/Exams2-2026/Notas.pdf)
