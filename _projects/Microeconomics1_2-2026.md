@@ -34,6 +34,7 @@ category: teaching
 - [First Term 2nd chance](/assets/pdf/Exams2-2026/ExamI_rec.pdf)
 - [Second Term](/assets/pdf/Exams2-2026/ExamII.pdf)
 - [Third Term](/assets/pdf/Exams2-2026/ExamIII.pdf)
+- [Final Term I](/assets/pdf/Exams2-2026/Exam_F1.pdf)
 
 ## Solutions
 - [First Term Solutions](/assets/pdf/Exams2-2026/ExamI_Sol.pdf)
